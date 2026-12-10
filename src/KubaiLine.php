@@ -1099,6 +1099,9 @@ enum KubaiLine: string
     /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:columns-2 */
     case Columns_2 = 'kubai-line:columns-2';
 
+    /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:comb */
+    case Comb = 'kubai-line:comb';
+
     /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:command */
     case Command = 'kubai-line:command';
 
@@ -1900,6 +1903,9 @@ enum KubaiLine: string
     /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:group */
     case Group = 'kubai-line:group';
 
+    /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:hair-dryer */
+    case HairDryer = 'kubai-line:hair-dryer';
+
     /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:hammer */
     case Hammer = 'kubai-line:hammer';
 
@@ -2265,6 +2271,9 @@ enum KubaiLine: string
 
     /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:link-2 */
     case Link_2 = 'kubai-line:link-2';
+
+    /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:lipstick */
+    case Lipstick = 'kubai-line:lipstick';
 
     /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:list */
     case List = 'kubai-line:list';
@@ -2668,6 +2677,9 @@ enum KubaiLine: string
     /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:nail */
     case Nail = 'kubai-line:nail';
 
+    /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:nail-polish */
+    case NailPolish = 'kubai-line:nail-polish';
+
     /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:navigation */
     case Navigation = 'kubai-line:navigation';
 
@@ -2871,6 +2883,9 @@ enum KubaiLine: string
 
     /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:percent */
     case Percent = 'kubai-line:percent';
+
+    /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:perfume */
+    case Perfume = 'kubai-line:perfume';
 
     /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:person-running */
     case PersonRunning = 'kubai-line:person-running';
@@ -3132,6 +3147,9 @@ enum KubaiLine: string
 
     /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:rewind */
     case Rewind = 'kubai-line:rewind';
+
+    /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:ring-light */
+    case RingLight = 'kubai-line:ring-light';
 
     /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:road */
     case Road = 'kubai-line:road';

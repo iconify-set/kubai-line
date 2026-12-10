@@ -47,7 +47,7 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `kubai-line` |
-| Icons | 1,438 |
+| Icons | 1,444 |
 | Deprecated icons | 0 (hidden by Iconify, still rendered) |
 | Author | [Kubai087](https://github.com/kubai087/kubai-icons) |
 | License | [MIT](https://github.com/kubai087/kubai-icons/blob/master/LICENSE-ICONS) (`MIT`) |
