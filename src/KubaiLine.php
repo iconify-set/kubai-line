@@ -1102,6 +1102,9 @@ enum KubaiLine: string
     /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:comb */
     case Comb = 'kubai-line:comb';
 
+    /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:combination-lock */
+    case CombinationLock = 'kubai-line:combination-lock';
+
     /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:command */
     case Command = 'kubai-line:command';
 
@@ -2128,6 +2131,9 @@ enum KubaiLine: string
     /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:italic */
     case Italic = 'kubai-line:italic';
 
+    /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:item-tracker */
+    case ItemTracker = 'kubai-line:item-tracker';
+
     /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:iteration-ccw */
     case IterationCcw = 'kubai-line:iteration-ccw';
 
@@ -2812,6 +2818,9 @@ enum KubaiLine: string
     /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:panorama */
     case Panorama = 'kubai-line:panorama';
 
+    /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:paper-shredder */
+    case PaperShredder = 'kubai-line:paper-shredder';
+
     /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:paperclip */
     case Paperclip = 'kubai-line:paperclip';
 
@@ -3232,6 +3241,9 @@ enum KubaiLine: string
     /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:scan-face */
     case ScanFace = 'kubai-line:scan-face';
 
+    /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:scan-fingerprint */
+    case ScanFingerprint = 'kubai-line:scan-fingerprint';
+
     /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:scan-line */
     case ScanLine = 'kubai-line:scan-line';
 
@@ -3294,6 +3306,9 @@ enum KubaiLine: string
 
     /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:section */
     case Section = 'kubai-line:section';
+
+    /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:security-key */
+    case SecurityKey = 'kubai-line:security-key';
 
     /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:semicircle */
     case Semicircle = 'kubai-line:semicircle';
@@ -3492,6 +3507,9 @@ enum KubaiLine: string
 
     /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:slideshow */
     case Slideshow = 'kubai-line:slideshow';
+
+    /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:smart-lock */
+    case SmartLock = 'kubai-line:smart-lock';
 
     /** @see https://icones.js.org/collection/kubai-line?icon=kubai-line:smart-speaker */
     case SmartSpeaker = 'kubai-line:smart-speaker';
